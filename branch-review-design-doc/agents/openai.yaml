@@ -1,0 +1,4 @@
+interface:
+  display_name: "Branch Review Design Doc"
+  short_description: "Generate review-ready design docs from current branch changes."
+  default_prompt: "Generate a project design document for the current branch only, focused on review materials and measurable work scope."
